@@ -26,7 +26,7 @@ The bird also cannot move above the top of the window.
 ## Project Structure
 
 | File | Purpose |
-|
+| --- | --- |
 | `App.java` | Creates the Swing window and starts the game. |
 | `FlappyBird.java` | Implements the game panel, assets, physics, pipes, scoring, collision detection, and keyboard input. |
 | `flappybirdbg.png` | Background image. |
